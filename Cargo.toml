@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/oxide-fx-dsp",
+    "crates/oxide-fx-host",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+oxide-fx-dsp = { path = "crates/oxide-fx-dsp" }

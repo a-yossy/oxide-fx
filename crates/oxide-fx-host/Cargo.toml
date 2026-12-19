@@ -1,0 +1,7 @@
+[package]
+name = "oxide-fx-host"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+oxide-fx-dsp.workspace = true
